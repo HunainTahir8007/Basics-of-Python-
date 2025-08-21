@@ -1,0 +1,5 @@
+print("hello world")
+a=input("emter the number ")
+print(a)
+sentence =input("enter the sentence ")
+print(sentence)
