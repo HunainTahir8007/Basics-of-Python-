@@ -1,1 +1,1 @@
-All Basic codes of python
+basic codes of python
