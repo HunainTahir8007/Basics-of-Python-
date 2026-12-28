@@ -1,9 +1,0 @@
-[
-    {
-        "type": "expense",
-        "amount": 2000.0,
-        "category": "Transportation",
-        "description": "Todays travel to university",
-        "date": "2026-12-11"
-    }
-]
