@@ -1,0 +1,21 @@
+def validate_text(text):
+    if not isinstance(text, str):
+        return False, "Error: input must be text a string."
+    if text.strip() == "":
+        return False, "Error: text is empty. Please enter some text."
+    return True, "OK"
+
+def word_count(text):
+    words = text.split()
+    return {
+        "words": len(words),
+        "characters": len(text),
+        "sentences": text.count(".")
+    }
+ok = validate_text("Hello to the world")
+print(ok)
+res = validate_text(20)
+print(res)
+
+wrd =  word_count("Hello to the world. Today i am writing code in python.")
+print(wrd)
